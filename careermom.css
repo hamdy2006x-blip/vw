@@ -1,0 +1,135 @@
+body {
+  font-family: Arial, sans-serif;
+  background: url("") no-repeat center center/cover;
+  backdrop-filter: blur(6px);
+  color: white;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: rgba(98, 12, 124, 0.7);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.navbar h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-buttons button {
+  margin-left: 10px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #ffffff;
+  color: #620c7c;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-buttons button:hover {
+  background: #d6c1e6;
+}
+
+/* Container */
+.container {
+  margin-top: 120px;
+  background: linear-gradient(135deg, #6b017981, #4652d3);
+  padding: 50px;
+  border-radius: 20px;
+  display: inline-block;
+  max-width: 800px;
+  width: 90%;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.container h1 {
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.container p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* Buttons */
+.start-btn,
+.quiz-btn,
+.submit-btn {
+  margin-top: 20px;
+  padding: 12px 24px;
+  background: #007BFF;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.start-btn:hover,
+.quiz-btn:hover,
+.submit-btn:hover {
+  background: #0056b3;
+}
+
+/* Video Section */
+.lesson iframe {
+  margin-top: 20px;
+  border-radius: 12px;
+  max-width: 100%;
+}
+
+/* Quiz Section */
+.quiz {
+  margin-top: 40px;
+  text-align: left;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.quiz h3 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.quiz p {
+  font-weight: bold;
+  margin: 15px 0 10px;
+}
+
+.quiz label {
+  display: block;
+  margin-bottom: 8px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+/* Result */
+#quizResult {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Hidden */
+.hidden {
+  display: none;
+}

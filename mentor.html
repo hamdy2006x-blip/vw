@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mentors - CyberLab</title>
+  <link rel="stylesheet" href="mentor.css">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <a href="index.html" title="Home"><i class="fas fa-home"></i></a>
+    <a href="sign.html" title="About"><i class="fas fa-info-circle"></i></a>
+    <a href="log-in.html" title="Courses"><i class="fas fa-graduation-cap"></i></a>
+    <a href="mentor.html" title="Mentors"><i class="fas fa-users"></i></a>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">CyberLab</div>
+    <div class="nav-buttons">
+      <button id="translateBtn">Translate</button>
+      <button class="next-btn">Next</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Meet Our Mentors</h1>
+    <p>We connect you with experienced mentors to guide your journey in technology and digital skills.</p>
+  </section>
+
+  <!-- Mentors Cards -->
+  <section class="mentors-container">
+    <div class="mentor-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png" alt="Mentor 1">
+      <h3>Sarah Ali</h3>
+      <p>AI Specialist guiding moms and teens in AI basics and projects.</p>
+    </div>
+    <div class="mentor-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/4329/4329443.png" alt="Mentor 2">
+      <h3>Omar Hassan</h3>
+      <p>Cybersecurity expert helping families stay safe online.</p>
+    </div>
+    <div class="mentor-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/921/921106.png" alt="Mentor 3">
+      <h3>Layla Mohamed</h3>
+      <p>Career mentor supporting university students with career guidance.</p>
+    </div>
+  </section>
+
+  <!-- Join as Mentor -->
+  <section class="join-mentor">
+    <h2>Become a Mentor</h2>
+    <form id="mentorForm">
+      <input type="text" id="mentorName" placeholder="Your Name" required>
+      <input type="email" id="mentorEmail" placeholder="Your Email" required>
+      <textarea id="mentorMessage" placeholder="Why do you want to be a mentor?" required></textarea>
+      <button type="submit" class="btn">Submit</button>
+    </form>
+  </section>
+
+  <script src="mentor.js"></script>
+</body>
+</html>

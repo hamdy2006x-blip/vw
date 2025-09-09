@@ -1,0 +1,46 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f9fafb;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #1e3a8a;
+}
+
+.lesson {
+  margin: 40px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  max-width: 700px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.lesson.hidden {
+  display: none;
+}
+
+.video {
+  margin: 20px 0;
+  text-align: center;
+}
+
+.quiz {
+  margin-top: 20px;
+}
+
+.quiz button {
+  background: #1e3a8a;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.quiz button:hover {
+  background: #2563eb;
+}

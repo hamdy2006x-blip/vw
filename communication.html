@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Lesson 1</title>
+  <link rel="stylesheet" href="ai-moms.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <h2>CyberLab</h2>
+    <div class="nav-buttons">
+      <button id="translateBtn">Translate</button>
+      <button id="nextBtn" disabled>Next</button>
+    </div>
+  </nav>
+
+  <!-- Main Section -->
+  <div class="container">
+    <h1 id="mainTitle">How To deal with ATM</h1>
+    <p id="mainDesc">Learning how to deal well with ATM</p>
+
+    <!-- Start Lesson Button -->
+    <button id="startLessonBtn" class="start-btn">Start Lesson</button>
+
+    <!-- Video Section -->
+    <div id="lessonContent" class="lesson hidden">
+      <h2 id="lessonTitle">Lesson 1: Dealing with ATM</h2>
+      <iframe width="560" height="315"
+        src="VV.mp4"
+        title="AI video"
+        frameborder="0"
+        allowfullscreen></iframe>
+
+      <button id="doQuizBtn" class="quiz-btn">Do Quiz</button>
+    </div>
+
+    <!-- Quiz Section -->
+    <div id="quizSection" class="quiz hidden">
+      <h3 id="quizHeader">Quiz: Test Your Knowledge</h3>
+      <form id="quizForm">
+        <p>1. What does AI stand for?</p>
+        <label><input type="radio" name="q1" value="a"> Artificial Information</label><br>
+        <label><input type="radio" name="q1" value="b"> Artificial Intelligence</label><br>
+        <label><input type="radio" name="q1" value="c"> Automated Integration</label><br>
+
+        <p>2. Which is an example of AI?</p>
+        <label><input type="radio" name="q2" value="a"> Washing Machine</label><br>
+        <label><input type="radio" name="q2" value="b"> Google Assistant</label><br>
+        <label><input type="radio" name="q2" value="c"> Calculator</label><br>
+
+        <p>3. AI is mainly used to:</p>
+        <label><input type="radio" name="q3" value="a"> Store water</label><br>
+        <label><input type="radio" name="q3" value="b"> Simulate human intelligence</label><br>
+        <label><input type="radio" name="q3" value="c"> Print documents</label><br>
+
+        <p>4. Which field is AI applied in?</p>
+        <label><input type="radio" name="q4" value="a"> Healthcare</label><br>
+        <label><input type="radio" name="q4" value="b"> Cooking only</label><br>
+        <label><input type="radio" name="q4" value="c"> Sleeping</label><br>
+
+        <p>5. Machine Learning is a branch of:</p>
+        <label><input type="radio" name="q5" value="a"> Chemistry</label><br>
+        <label><input type="radio" name="q5" value="b"> Artificial Intelligence</label><br>
+        <label><input type="radio" name="q5" value="c"> Physics</label><br>
+
+        <p>6. Which is NOT an AI system?</p>
+        <label><input type="radio" name="q6" value="a"> Siri</label><br>
+        <label><input type="radio" name="q6" value="b"> Alexa</label><br>
+        <label><input type="radio" name="q6" value="c"> Ordinary light bulb</label><br>
+
+        <p>7. Why is AI important?</p>
+        <label><input type="radio" name="q7" value="a"> Helps in solving complex problems</label><br>
+        <label><input type="radio" name="q7" value="b"> Only used for fun</label><br>
+        <label><input type="radio" name="q7" value="c"> Useless in real life</label><br>
+
+        <button type="submit" class="submit-btn">Submit Quiz</button>
+      </form>
+      <p id="quizResult"></p>
+    </div>
+  </div>
+
+  <script src="ai-moms.js"></script>
+</body>
+</html>
